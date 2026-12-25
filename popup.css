@@ -5,33 +5,125 @@
 }
 
 body {
-    width: 300px;
-    padding: 10px;
+    width: 360px;
+    max-height: 500px;
+    overflow-y: auto;
+    padding: 12px;
     font-family: system-ui, sans-serif;
+    background: #0f172a;
+    color: #f8fafc;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #1e293b;
+}
+
+.header h3 {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.countBadge {
+    background: #2563eb;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 50px;
 }
 
 #videoDisplayDemo {
-    width: 100%;
     display: flex;
     flex-direction: column;
-    gap: 8px;
+    gap: 10px;
 }
 
-.videoItem {
+.videoCard {
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px;
+    gap: 10px;
+    padding: 8px;
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    transition: border-color 0.15s ease;
 }
 
-.videoItem p {
-    margin: 0;
+.videoCard:hover {
+    border-color: #3b82f6;
+}
+
+.thumbWrap {
+    position: relative;
+    width: 110px;
+    height: 68px;
+    flex-shrink: 0;
+    border-radius: 6px;
+    overflow: hidden;
+    background: #020617;
+}
+
+.thumbWrap video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.durationBadge {
+    position: absolute;
+    bottom: 4px;
+    right: 4px;
+    background: rgba(0, 0, 0, 0.78);
+    color: #fff;
+    font-size: 10px;
+    padding: 1px 5px;
+    border-radius: 4px;
+}
+
+.videoInfo {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-width: 0;
+    flex: 1;
+}
+
+.videoTitle {
+    font-size: 12px;
+    font-weight: 500;
+    white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
-    white-space: nowrap;
 }
 
-.videoItem button {
-    flex-shrink: 0;
+.videoMeta {
+    font-size: 11px;
+    color: #94a3b8;
+}
+
+.downloadBtn {
+    align-self: flex-start;
+    padding: 5px 12px;
+    font-size: 11px;
+    font-weight: 600;
+    color: #fff;
+    background: #2563eb;
+    border: none;
+    border-radius: 6px;
     cursor: pointer;
+    transition: background 0.15s ease;
+}
+
+.downloadBtn:hover:not(:disabled) {
+    background: #1d4ed8;
+}
+
+.downloadBtn:disabled {
+    background: #475569;
+    cursor: not-allowed;
 }
