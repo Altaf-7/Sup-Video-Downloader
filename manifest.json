@@ -1,0 +1,24 @@
+{
+    "manifest_version": 3,
+    "name": "Sup Video Downloader",
+    "version": "1.0",
+    "description": "Download videos from anywhere or any tab.",
+    "permissions": [
+        "activeTab",
+        "scripting",
+        "downloads"
+    ],
+    "icons": {
+        "16": "assets/logo_16.png",
+        "48": "assets/logo_48.png",
+        "128": "assets/logo_128.png"
+    },
+    "action": {
+        "default_popup": "popup.html",
+        "default_icon": {
+            "16": "assets/logo_16.png",
+            "48": "assets/logo_48.png",
+            "128": "assets/logo_128.png"
+        }
+    }
+}
